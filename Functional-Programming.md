@@ -60,7 +60,19 @@ arrayToPowerOfTwo(numbers) // [4, 8, 16, 32]
 ## Pure Functions
 This `powerOfTwo` function is what's called a "Pure Function". A pure function is a function that returns exactly the same format of data as it receives. `powerOfTwo` takes a number and yields a number. If called without parameters, a pure function should not do anything. And it should not produce any side effects — meaning it should do anything else than transform and return the passed data. The `greetPerson` function above is _not_ a pure function, because it takes an object and returns a string.
 
-
+## Applying these concepts
+In my project, I have a folder with utility scripts. One of these utilities is `replaceAll`. This function takes a string, the part to replace, and what to replace it with and returns a new string with the replaced parts. It looks like this.
+```js
+export function replaceAll(
+  string,
+  replace,
+  replaceBy
+) {
+  const regex = new RegExp(replace, 'g')
+  const newString = string.replace(regex, replaceBy)
+  return newString
+}
+```
 
 ### Sources
 - Elliot, E. (2016, March 26). Master the JavaScript Interview: What is a Pure Function? Medium. https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976
