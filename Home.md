@@ -15,3 +15,14 @@ In partnership with the [Volkskrant](https://www.volkskrant.nl/) and [@cmda-tt](
 ## Datasets and sources
 I will be using the Open Parking Datasets from [RDW](https://opendata.rdw.nl/browse?category=Parkeren) throughout this project, as they're highly accessible and very thorough.
 
+<!-- 
+  Readme niet meer geupdate?
+  wiki nogal leeg. 
+  Paar vette patterns geschreven voor data ophalen en opschonen.
+  Separation of concerns niet altijd clean.
+  Over code op nerd niveau gesprek. 
+  Mis in de wiki uitleg FP principles en hoe toegepast.
+  Mis update pattern uitleg. 
+  Nog geen werkend voorbeeld. 
+  Code quality is top, docs nog niet af 
+-->

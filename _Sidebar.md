@@ -1,19 +1,18 @@
 # Introduction
 1. [Home](./Home)
-2. [Insights](./Insights)
-3. [Cleaning Data](./Cleaning-Data)
+1. [Insights](./Insights)
+1. [Cleaning Data](./Cleaning-Data)
 
-# Research
-4. [Research](./Research)
-
-# Technical Concepts
-5. [Getting Started With D3](./Getting-Started-With-D3)
-6. [Technical Details](./Technical-Details)
-7. [Project Setup](./Project-Setup)
+# Technical Details
+1. [Research](./Research)
+1. [Functional Programming](./Functional-Programming)
+1. [Getting Started With D3](./Getting-Started-With-D3)
+1. [Technical Details](./Technical-Details)
+1. [Project Setup](./Project-Setup)
 
 # Deliverables
-8. [Concept](./Concept)
-9. [Creating a visualisation](./Creating-a-visualisation)
+1. [Concept](./Concept)
+1. [Creating a visualisation](./Creating-a-visualisation)
 
 # Notes
-10. [Adventure Log](./Adventure-Log)
+1. [Adventure Log](./Adventure-Log)

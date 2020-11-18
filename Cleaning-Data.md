@@ -119,3 +119,66 @@ export default async function cleanData() {
   return mergedData
 }
 ```
+
+The above code merges and cleans up data from three different datasets. Say the returned data from the first dataset looks like this:
+```json
+{
+  areadesc: "Parkeergarage Stationsplein (Weert)",
+  areaid: "988_STAT",
+  areamanagerid: "988",
+  enddataarea: "29991231",
+  location: {
+    latitude: "51.249263663", 
+    longitude: "5.705462804", 
+    human_address: "{"address": "", "city": "", "state": "", "zip": ""}"
+  },
+  startdataarea: "20141027",
+  usageid: "GARAGEP",
+}
+```
+
+The first function will merge this data with the data from the next dataset, resulting in this large object:
+
+```json
+{
+  areadesc: "Parkeergarage Stationsplein (Weert)",
+  areaid: "988_STAT",
+  areamanagerid: "988",
+  capacity: "97",
+  chargingpointcapacity: "0",
+  disabledaccess: "0",
+  enddataarea: "29991231",
+  limitedaccess: "N",
+  location: {
+    latitude: "51.249263663", 
+    longitude: "5.705462804", 
+    human_address: "{"address": "", "city": "", "state": "", "zip": ""}"
+  },
+  maximumvehicleheight: "210",
+  startdataarea: "20141027",
+  startdatespecifications: "20191018143131",
+  usageid: "GARAGEP"
+}
+```
+
+As you can see, all numeric values are represented in quotes — meaning they are strings. This is dirty behaviour, and is something I want to clean up before I get to using the data.
+Aditionally, I want to remove keys in the data I won't be using, such as `startdatearea`.
+
+After the third `.map()` on the dataset, the data should look like this.
+```json
+{
+  areaId: "988_STAT",
+  areaManagerId: 988,
+  chargingPointCapacity: 0,
+  description: "Parkeergarage Stationsplein (Weert)",
+  hourlyCost: 1.30,
+  location: {
+    latitude: 51.249263663, 
+    longitude: 5.705462804, 
+  },
+  parkingCapacity: 97,
+  wheelchairAccessible: false
+}
+```
+
+Et voilà, ✨utterly pristine✨ data!
