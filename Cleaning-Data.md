@@ -34,7 +34,7 @@ const capitalizeFirst = (string) => (
 )
 ```
 
-### `removeWhitespce`
+### `removeWhitespace`
 > Removes leading and trailing whitespace from object properties.
 ```js
 export function removeWhitespace(data, property) {
@@ -121,7 +121,7 @@ export default async function cleanData() {
 ```
 
 The above code merges and cleans up data from three different datasets. Say the returned data from the first dataset looks like this:
-```json
+```js
 {
   areadesc: "Parkeergarage Stationsplein (Weert)",
   areaid: "988_STAT",
@@ -130,7 +130,12 @@ The above code merges and cleans up data from three different datasets. Say the 
   location: {
     latitude: "51.249263663", 
     longitude: "5.705462804", 
-    human_address: "{"address": "", "city": "", "state": "", "zip": ""}"
+    human_address: { 
+      address: "", 
+      city: "", 
+      state: "", 
+      zip: ""
+    }
   },
   startdataarea: "20141027",
   usageid: "GARAGEP",
@@ -139,7 +144,7 @@ The above code merges and cleans up data from three different datasets. Say the 
 
 The first function will merge this data with the data from the next dataset, resulting in this large object:
 
-```json
+```js
 {
   areadesc: "Parkeergarage Stationsplein (Weert)",
   areaid: "988_STAT",
@@ -165,7 +170,7 @@ As you can see, all numeric values are represented in quotes — meaning they ar
 Aditionally, I want to remove keys in the data I won't be using, such as `startdatearea`.
 
 After the third `.map()` on the dataset, the data should look like this.
-```json
+```js
 {
   areaId: "988_STAT",
   areaManagerId: 988,
