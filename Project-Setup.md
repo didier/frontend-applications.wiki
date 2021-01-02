@@ -6,7 +6,7 @@ I'll be using the [Svite](https://github.com/dominikg/svite) builder, which the 
 For more details on the tech used, refer to [Technical Details]('./Technical-Details')
 
 ```bash
-npx svite create -pm yarn -t postcss-tailwind -sc frontend-data
+npx svite create -pm yarn -t postcss-tailwind -sc frontend-applocations
 
 # Use npx to create a new Svite app, using yarn as a package manager, and use the template for PostCSS and TailwindCSS
 ```
