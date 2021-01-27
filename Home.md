@@ -1,7 +1,9 @@
 # ❖ Front-end Applications
 
-This wiki will document my process and decision making during the @cmda-tt subject of Front-end Applications as part of semester Information Design.
+This wiki documents my process and decision making during the @cmda-tt subject of Front-end Applications as part of semester Information Design.
 --
+
+![Demo](https://dsc.cloud/9e026c/79IZ6AwZqYWVivSDlHuIxQIP2rGEbcItjZy77Y9tSrbx8ESarW2mdp2mFmWbfFeBLoTn7PCfXJx7ihYDDQ1d3haKOkxy2uHF8q1w.gif)
 
 ## Introduction
 
