@@ -15,6 +15,7 @@
 1. [Getting Started With D3](./Getting-Started-With-D3)
 
 # Frontend Applications
+
 1. [What is a Framework?](./What-is-a-Framework)
 1. [Technical Details](./Technical-Details)
 1. [Project Setup](./Project-Setup)
@@ -23,3 +24,4 @@
 # Notes
 
 1. [Adventure Log](./Adventure-Log)
+1. [Changes and Improvements](./Changes-and-Improvements)
