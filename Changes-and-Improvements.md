@@ -34,3 +34,6 @@ If this is done for both the left and bottom (y and x) axes, you've got yourself
 Sometimes, some properties would return undefined or `NaN`
 . Using some type checking and the `Number.isNaN` function, I've been able to resolve these issues.
 
+## Fully-responsive charts
+
+I've added a way to auto-size and scale the charts based on the parent width and height. This is done using reactive assignment in Svelte.
