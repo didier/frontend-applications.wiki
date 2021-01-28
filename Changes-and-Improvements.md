@@ -29,6 +29,10 @@ I've created an `Axis` component which I can pass a position `<bottom, left>` an
 
 If this is done for both the left and bottom (y and x) axes, you've got yourself a clear chart!
 
+## Create new chart component that uses Svelte for building the chart, using D3 only as a calculation tool.
+
+See https://github.com/didier/frontend-applications/blob/main/src/components/atoms/LineChart.svelte
+
 ## ⚙ — Refined data cleaning to make it less error prone
 
 Sometimes, some properties would return undefined or `NaN`
